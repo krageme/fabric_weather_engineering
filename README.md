@@ -1,16 +1,16 @@
-# fabric_weather_engineering
+# Danish public data engineering project
 Repo for managing CI/CD on Fabric data engineering project.
 
 ## Branching Strategy
 
 ### Main Branches
-- **main**: Production-ready code (connected to fabric-weather-prod workspace)
-- **develop**: Development branch (connected to fabric-weather-dev workspace)
+- **main**: Production-ready code (connected to fabric-prod workspace)
+- **develop**: Development branch (connected to fabric-dev workspace)
 
 ### Feature Branches
 - Pattern: `feature/{issue-number}-{description}`
 - Examples:
-  - `feature/01-dmi-api-setup`
+  - `feature/01-api-setup`
   - `feature/02-bronze-ingestion`
   - `feature/03-silver-transformation`
 - Lifetime: Short-lived (1-2 weeks per feature)
