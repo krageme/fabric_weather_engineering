@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "weather_analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "94a69f75-63f4-9c2f-4071-33aec9b7a2ff"
+  }
+}
